@@ -1,4 +1,4 @@
-GELMIŲ LOBIS | v1.0
+GELMIŲ LOBIS | v1.1
 
 PALEIDIMAS
 - Įkelk visus šio aplanko failus į naują viešą GitHub saugyklą ir įjunk Settings > Pages (main, /root).
@@ -16,6 +16,11 @@ KUR KĄ KEISTI (index.html)
 - LV - lygių sunkumas; UP - bonusai; ZONES - vietovių spalvos; SUITS - kostiumai.
 
 VERSIJŲ ISTORIJA
+v1.1 (2026-12-23) Pakeistas tik index.html (ir šis failas).
+- Iliustruotos taisyklės "Kaip žaisti" ir patarimai žaidžiant, kai su kuo nors susiduri pirmą kartą.
+- Ryškesnis vaizdas: raiška nebemažinama be reikalo (pvz., įjungus energijos taupymą).
+- Lengvesni pirmi lygiai, daugiau oro, po nesėkmės - apsauginis burbulas kitam bandymui.
+- Taisytas tuščias ruožas ekrano apačioje, kai žaidimas pridėtas į pradžios ekraną.
 v1.0 (2026-12-22) Pirma versija.
 
 ŠALTINIAI
